@@ -1,7 +1,6 @@
 # Name: Amarnath reddy Tatireddy
 # Roll no:16314179
 # Question 2:
-# SecondAssignment
 ![Screenshot (290)](https://user-images.githubusercontent.com/85716175/132153375-f60bd386-240a-47ff-b11b-95520ec543af.png)
 ![Screenshot (291)](https://user-images.githubusercontent.com/85716175/132153376-b7da156d-92f7-4532-9b0e-91173ede1420.png)
 ![Screenshot (292)](https://user-images.githubusercontent.com/85716175/132153377-23551ff1-65f9-449b-a38e-87fd8d84388d.png)
